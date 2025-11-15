@@ -1,0 +1,33 @@
+# Clojure
+.cpcache/
+.clj-kondo/.cache/
+target/
+classes/
+checkouts/
+pom.xml
+*.jar
+*.class
+
+# Leiningen
+.lein-repl-history
+.lein-failures
+.lein-plugins/
+.nrepl-port
+
+# Clojure CLI
+.clojure/
+
+# IDE - Cursor / VSCode
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
